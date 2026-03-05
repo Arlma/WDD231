@@ -83,6 +83,17 @@ header h1 {
     gap: 1rem;
   }
 }
+.attributions-main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.center-text {
+  margin-top: 2rem;
+  text-align: center;
+}
+
 
 /* ================= HERO SECTION ================= */
 .hero {
